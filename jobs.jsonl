@@ -1,0 +1,4 @@
+{"id": "job-001", "type": "summarize", "text": "GitHub Actionsを使うと、リポジトリへのプッシュや手動トリガーをきっかけに定型バッチ処理を自動実行できます。成果物をアーティファクトとして保存すれば、実行結果の追跡や共有も簡単です。", "options": {"max_length": 50}}
+{"id": "job-002", "type": "classify", "text": "ログイン画面でパスワードを再設定しようとしたところ、確認メールが届かずにエラーコード500が表示されます。再現手順と発生時刻を添えて報告します。", "options": {"labels": ["bug", "feature", "question"]}}
+{"id": "job-003", "type": "tag", "text": "Python標準ライブラリだけでJSONLファイルを逐次読み込み、ジョブごとに結果とMarkdownサマリーを出力する軽量なバッチランナーの実装例です。", "options": {"max_tags": 3}}
+{"id": "job-004", "type": "format", "text": "項目1: 入力ファイルの確認 項目2: 各ジョブの実行 項目3: results.jsonlとsummary.mdの出力 項目4: アーティファクトのアップロード", "options": {"style": "markdown_bullets"}}
